@@ -1,0 +1,19 @@
+{
+  "appName": "RITSiNG",
+  "developer": "REACH",
+  "latestVersion": "1.5.0",
+  "versionCode": 150,
+  "minimumVersionCode": 140,
+  "forceUpdate": false,
+  "updateAvailable": true,
+  "releaseDate": "2027-01-01",
+  "releaseNotes": [
+    "Added automatic update checker",
+    "Improved playback stability",
+    "Improved remote connection",
+    "Fixed unavailable video skipping"
+  ],
+  "downloads": {
+    "android": "https://github.com/ritsingapp/ritsing-updates/releases/latest/download/RITSiNG.apk"
+  }
+}
